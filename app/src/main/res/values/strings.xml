@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Math Trainer</string>
+    <string name="level_format">Уровень: %d</string>
+    <string name="score_format">Очки: %d</string>
+    <string name="timer_format">⏱️ %d сек</string>
+    <string name="timer_zero">⏱️ 0 сек</string>
+    <string name="enter_answer">Введи ответ!</string>
+    <string name="enter_number">Введи число!</string>
+    <string name="correct_answer">Правильно! ✅</string>
+    <string name="level_completed">🎉 Уровень пройден! Нажми \'Следующий уровень\' 🎉</string>
+    <string name="victory">🏆 ПОБЕДА! Ты прошел игру! 🏆</string>
+    <string name="wrong_answer">❌ Ошибка! Правильный ответ: %d</string>
+    <string name="remaining_errors">Неверно! Осталось ошибок: %d/3</string>
+    <string name="win_text">🏆 ПОБЕДА! Счет: %d 🏆</string>
+    <string name="lose_text">💀 ИГРА ОКОНЧЕНА! Счет: %d 💀</string>
+</resources>
